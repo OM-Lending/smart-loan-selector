@@ -9,6 +9,7 @@ import { ClerkProvider } from '@clerk/nextjs';
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 export const metadata: Metadata = {
+  metadataBase: process.env.APP_BASE_URL ? new URL(process.env.APP_BASE_URL) : undefined,
   title: 'Smart Loan Selector | Compare Home Loan Rates in Australia',
   description: 'Real-time Australian home loan rates powered by CDR Open Banking technology.',
 };
